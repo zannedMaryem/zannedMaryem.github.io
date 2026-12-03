@@ -141,6 +141,31 @@ https://github.com/zannedMaryem/holberton_HomeMaintain
 
 ---
 
+### 🏡 HBnB — Airbnb-Inspired Full-Stack Application
+
+**A full-stack web application inspired by Airbnb, developed as a major software engineering project at Holberton School.**
+
+HBnB was built to explore the architecture of a real-world web platform, from the data layer and business logic to RESTful APIs and client-side interaction.
+
+The project focuses on designing a structured and maintainable application with:
+
+- 🔐 **User authentication & management**
+- 🏠 **Property / place management**
+- ⭐ **Reviews & ratings**
+- 🔎 **API-based data interaction**
+- 🗄️ **Database persistence**
+- 🏗️ **Layered application architecture**
+- 🌐 **RESTful API design**
+
+**Tech Stack**
+
+`Python` `Flask` `REST API` `SQLAlchemy` `MySQL` `JavaScript` `HTML` `CSS`
+
+🔗 **Repository:**  
+https://github.com/zannedMaryem/holbertonschool-hbnb
+
+---
+
 ### 🌐 Full-Stack Web Projects
 
 A collection of projects developed while building my software engineering foundation, covering:
@@ -165,3 +190,87 @@ Explore my repositories to see my progression from fundamentals to complete appl
 Full-Stack Development
         │
         ├── React & Modern Frontend Architecture
+        ├── TypeScript
+        ├── Node.js & Express
+        ├── REST API Design
+        ├── MongoDB & SQL
+        ├── Authentication & Security
+        └── Software Architecture
+```
+
+I believe that becoming a good developer is not about knowing every technology — it's about understanding **how to learn, how to solve problems, and how to build reliable solutions.**
+
+---
+
+## 🧠 Engineering Mindset
+
+My background in **mechatronics engineering** continues to influence the way I approach software development.
+
+I naturally enjoy:
+
+**Analyzing → Designing → Building → Testing → Improving**
+
+Whether I'm debugging an API, designing a database schema, or developing a complete application, I focus on understanding the problem before choosing the solution.
+
+---
+
+## 📚 Education
+
+### 🎓 Holberton School
+
+**Software Engineering / Full-Stack Development**
+
+Hands-on training focused on:
+
+`Algorithms` `Python` `C` `JavaScript` `TypeScript` `Backend` `APIs` `Databases` `DevOps` `System Engineering`
+
+### 🎓 École Nationale d'Ingénieurs de Carthage
+
+**Diplôme National d'Ingénieur en Mécatronique des Systèmes Industriels et Embarqués**
+
+---
+
+## 🌍 Languages
+
+| Language | Level |
+|----------|-------|
+| 🇹🇳 Arabic | Native |
+| 🇫🇷 French | Very Good |
+| 🇬🇧 English | Very Good |
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, engineers, recruiters, and people working on interesting technology projects.
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/maryem-zanned/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+</a>
+
+<a href="mailto:zanned.maryem@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+</p>
+
+---
+
+<p align="center">
+  <i>"Build with purpose. Learn continuously. Improve relentlessly."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=120&section=footer"
+    alt="Footer"
+  />
+</p>
